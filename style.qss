@@ -1,0 +1,185 @@
+QLabel#common_label {
+	font-size: 24pt;
+	/* Font size */
+	font-family: "Helvetica";
+	/* Font family */
+	margin: 20px;
+}
+QLabel#common_label_main {
+	font-size: 14pt;
+	/* Font size */
+	font-family: "Helvetica";
+	/* Font family */
+margin: 10px;
+}
+
+QLabel#frame_label {
+
+	font-family: "Helvetica";
+	/* Font family */
+	width: 100%;
+	font-size: 24pt;
+	color: qlineargradient(spread:pad,
+			x1:0, y1:0, x2:1, y2:0,
+			stop:0 #243642,
+			stop:1 #387478);
+	;
+
+	padding: 100%;
+	border-radius: 5px;
+	font-weight: bold;
+}
+QLabel#frame_label_main {
+
+	font-family: "Helvetica";
+	/* Font family */
+	width: 100%;
+	font-size: 18pt;
+	text-align:center;
+	color: qlineargradient(spread:pad,
+			x1:0, y1:0, x2:1, y2:0,
+			stop:0 #243642,
+			stop:1 #387478);
+	;
+
+
+	border-radius: 5px;
+	font-weight: bold;
+}
+
+#event_frame {
+	background: qlineargradient(spread:pad,
+			x1:0, y1:0, x2:1, y2:1,
+			stop:0 #ff9a9e,
+			stop:0.5 #fad0c4,
+			stop:1 #fad0c4);
+}
+
+#login_frame {
+	background: qlineargradient(spread:pad,
+			x1:0, y1:0, x2:1, y2:1,
+			stop:0 #ff9a9e,
+			stop:0.5 #fad0c4,
+			stop:1 #fad0c4);
+}
+QLineEdit#common_input_main {
+	background-color: #F0F0F0;
+	/* Background color */
+	color: #333333;
+	/* Text color */
+	font-size: 14pt;
+	/* Font size */
+	font-family: "Arial";
+	/* Font family */
+	border: 2px solid #4CAF50;
+	/* Border color and width */
+	border-radius: 5px;
+	margin: 10px;
+	width: 50%;
+}
+
+QLineEdit#common_input_main:focus {
+	border: 2px solid #FFA500;
+	/* Border color when focused */
+}
+
+QLineEdit#common_input {
+	background-color: #F0F0F0;
+	/* Background color */
+	color: #333333;
+	/* Text color */
+	font-size: 24pt;
+	/* Font size */
+	font-family: "Arial";
+	/* Font family */
+	border: 2px solid #4CAF50;
+	/* Border color and width */
+	border-radius: 5px;
+	/* Rounded corners */
+	padding: 5px;
+	/* Padding inside the line edit */
+	margin: 20px;
+}
+
+QLineEdit#common_input:focus {
+	border: 2px solid #FFA500;
+	/* Border color when focused */
+}
+
+QPushButton#common_button {
+	background-color: #4CAF50;
+	/* Background color */
+	color: white;
+	/* Text color */
+	font-size: 16pt;
+	/* Font size */
+	font-family: "Arial";
+	/* Font family */
+	border: 2px solid #388E3C;
+	/* Border color */
+	border-radius: 10px;
+	/* Rounded corners */
+	padding: 10px 20px;
+	/* Padding inside the button */
+	margin: 20px;
+}
+
+QPushButton#common_button:hover {
+	background-color: #091057;
+	/* Background color on hover */
+}
+
+QPushButton#common_button:pressed {
+	background-color: #243642;
+	/* Background color when pressed */
+}
+
+QPushButton#common_button:disabled {
+	background-color: #B0BEC5;
+	/* Background color when disabled */
+	color: #757575;
+	/* Text color when disabled */
+	border: 2px solid #B0BEC5;
+	/* Border color when disabled */
+}
+
+
+
+QPushButton#common_button_main {
+	background-color: #4CAF50;
+	/* Background color */
+	color: white;
+	/* Text color */
+	font-size: 14pt;
+	/* Font size */
+	font-family: "Arial";
+	/* Font family */
+	border: 2px solid #388E3C;
+	/* Border color */
+	border-radius: 10px;
+	/* Rounded corners */
+
+}
+
+QPushButton#common_button_main:hover {
+	background-color: #091057;
+	/* Background color on hover */
+}
+
+QPushButton#common_button_main:pressed {
+	background-color: #243642;
+	/* Background color when pressed */
+}
+
+QPushButton#common_button_main:disabled {
+	background-color: #B0BEC5;
+	/* Background color when disabled */
+	color: #757575;
+	/* Text color when disabled */
+	border: 2px solid #B0BEC5;
+	/* Border color when disabled */
+}
+
+QMainWindow {
+	background-color: #f0f0f0;
+}
